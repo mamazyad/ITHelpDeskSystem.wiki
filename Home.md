@@ -2,7 +2,8 @@ Welcome to the IT Help Desk System wiki!
 
 In this wiki, the implementation of the system will be documented in-depth in the form of scrum logs.
 
-Table of contents:
+Table of contents: <br/>
+
 [Sprint 1: Creating the model](https://github.com/mamazyad/ITHelpDeskSystem/wiki/Sprint-1:-Creating-the-model)
 
 [Sprint 2: Implementation 1](https://github.com/mamazyad/ITHelpDeskSystem/wiki/Sprint-2:-Implementation-1)
