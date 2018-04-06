@@ -1,5 +1,3 @@
-# Sprint 1: Creating the model
-
 ## Sprint duration
 **Start date:** 22/02/2018
 **Start date:** 27/02/2018
