@@ -11,3 +11,5 @@ In this wiki, the implementation of the IT Help Desk system will be documented i
 [Sprint 3: Implementation 2](https://github.com/mamazyad/ITHelpDeskSystem/wiki/Sprint-3:-Implementation-2)
 
 [Sprint 4: Implementation 3](https://github.com/mamazyad/ITHelpDeskSystem/wiki/Sprint-4:-Implementation-3)
+
+[Sprint 5: Testing and final delivery](https://github.com/mamazyad/ITHelpDeskSystem/wiki/Sprint-5:-Testing-and-final-delivery)
